@@ -10,6 +10,11 @@ GoBGP is an open source Border Gateway Protocol (BGP) implementation designed fr
 modern environment and implemented in a modern programming language,
 [the Go Programming Language](http://golang.org/).
 
+> **Before deploying this fork.** Use this fork at your own risk. We
+> recommend testing each release in a staging environment that mirrors
+> production. In particular, verify route filters, peer behavior and session
+> recovery in an isolated lab.
+
 ----
 
 ## Install
